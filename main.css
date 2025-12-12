@@ -1,0 +1,58 @@
+:root{
+    --text: #424242;
+    --border: #515151;
+    --header: #515151;
+    --fondo: #121212;
+    --text-boton: #e8edf1;
+    --boton: #212121;
+    --bg-input: #1b1b1b;
+    --padding: 4px;
+    --bg-icon: #c7c7c7;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.icon{
+    width: 20px;
+    height: 20px;
+    color: var(--bg-icon);
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vb;
+    background-color: var(--fondo);
+}
+.container-secondary{
+    width: 42rem;
+    border: 2px solid var(--border)
+}
+
+.container-icons{
+    background-color: var(--header);
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 4px;
+    height: 35px;
+    padding: 0px 4px;
+}
+
+form{
+    display: grid;
+    flex-direction: column;
+    color: var(--text);
+    gap: 16px;
+    padding: 2px 14px;
+}
+
+.input-normalize{
+    background-color: var(--bg-input);
+    color: var(--text);
+    border: none;
+    padding: 10px;
+    border-bottom: 2px solid var(--border);
+}
