@@ -62,19 +62,40 @@
       </svg>
     </div>
     <form>
-        <!-- <fieldset> -->
-            <legend>name</legend>
-            <input type="text" class="input-normalize" name="" id="" value="" placeholder="Name"/>
-        <!-- </fieldset> -->
-        <input type="text" class="input-normalize" name="" id="" value="" placeholder="E-mail"/>
+        <div class="campo">
+            <input type="text" placeholder=" " class="input-normalize" required>
+            <label>Name</label>
+        </div>
+        <div class="campo">
+            <input type="text" placeholder=" " class="input-normalize" required>
+            <label>E-mail</label>
+        </div>
         <select class="input-normalize" >
-            <option>item 1</option>
-            <option>item 2</option>
-            <option>item 3</option>
-            <option>item 4</option>
+            <option>Item 1</option>
+            <option>Item 2</option>
+            <option>Item 3</option>
+            <option>Item 4</option>
         </select>
+        <div class="container-drag">
+          <input type="file" id="file-input" accept="image/*" hidden />
+          <label for="file-input" class="drag-area">
+            <div class="drag-content">
+              <img src="./icons/anadir-imagen.svg" class="drag-icon" />
+              <span class="file-info"></span>
+            </div>
+          </label>
+        </div>
+        <div class="check">
+          <input type="checkbox"/>
+          <label>Do you agree?</label>
+        </div>
+        <div class="container-boton-events">
+          <button class="boton" type="submit">SUBMIT</button>
+          <button class="boton" type="button">CLEAR</button>
+        </div>
     </form>
     </div>
     </div>
+    <script src="./page01.js"></script>
   </body>
 </html>
